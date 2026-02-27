@@ -1,0 +1,45 @@
+# =========================
+# Python / Virtual Env
+# =========================
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data & Datasets (VERY LARGE)
+# =========================
+encoded_data/
+encoded_data_policy/
+encoded_data_final/
+
+# =========================
+# Model Outputs / Checkpoints
+# =========================
+checkpoints/
+logs/
+wandb/
+tensorboard/
+
+# =========================
+# Training Artifacts
+# =========================
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
